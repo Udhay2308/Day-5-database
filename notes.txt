@@ -3,3 +3,20 @@ POST → Send data to create a new resource.
 PUT → Update/replace an existing resource completely.
 PATCH → Update part of an existing resource.
 DELETE → Remove a resource from the server.
+
+200 OK → Request succeeded
+201 Created → Resource created successfully
+204 No Content → Success with no response body
+
+400 Bad Request → Invalid client request
+401 Unauthorized → Authentication required or failed
+403 Forbidden → Permission denied
+404 Not Found → Resource not found
+405 Method Not Allowed → Method not allowed for this endpoint
+409 Conflict → Request conflicts with server state
+422 Unprocessable Entity → Validation error in request
+
+500 Internal Server Error → Server encountered an error
+502 Bad Gateway → Invalid response from upstream server
+503 Service Unavailable → Server temporarily unavailable
+504 Gateway Timeout → Upstream server timeout
