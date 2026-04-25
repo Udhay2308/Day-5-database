@@ -1,0 +1,5 @@
+GET → Retrieve data from the server.
+POST → Send data to create a new resource.
+PUT → Update/replace an existing resource completely.
+PATCH → Update part of an existing resource.
+DELETE → Remove a resource from the server.
